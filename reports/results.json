@@ -1,0 +1,224 @@
+{
+  "vgg16_1_epoch": {
+    "accuracy": 0.6961,
+    "accuracy_95ci": [
+      0.6701,
+      0.7221
+    ],
+    "macro_f1": 0.5335,
+    "macro_f1_95ci": [
+      0.5133,
+      0.553
+    ],
+    "per_class": {
+      "Coccidiosis": {
+        "precision": 0.9573,
+        "recall": 0.4499,
+        "f1-score": 0.6121,
+        "support": 349.0
+      },
+      "Healthy": {
+        "precision": 0.7625,
+        "recall": 0.8592,
+        "f1-score": 0.8079,
+        "support": 355.0
+      },
+      "Newcastle disease": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 84.0
+      },
+      "Salmonella": {
+        "precision": 0.5787,
+        "recall": 0.9319,
+        "f1-score": 0.714,
+        "support": 367.0
+      }
+    },
+    "by_label_source": {
+      "farm": {
+        "photos": 975,
+        "accuracy": 0.7313
+      },
+      "lab": {
+        "photos": 180,
+        "accuracy": 0.5056
+      }
+    },
+    "confusion_matrix": [
+      [
+        157,
+        46,
+        0,
+        146
+      ],
+      [
+        6,
+        305,
+        0,
+        44
+      ],
+      [
+        0,
+        25,
+        0,
+        59
+      ],
+      [
+        1,
+        24,
+        0,
+        342
+      ]
+    ]
+  },
+  "vgg16_best_epoch": {
+    "accuracy": 0.8372,
+    "accuracy_95ci": [
+      0.8147,
+      0.8571
+    ],
+    "macro_f1": 0.7842,
+    "macro_f1_95ci": [
+      0.7549,
+      0.8112
+    ],
+    "per_class": {
+      "Coccidiosis": {
+        "precision": 0.9623,
+        "recall": 0.8052,
+        "f1-score": 0.8768,
+        "support": 349.0
+      },
+      "Healthy": {
+        "precision": 0.9556,
+        "recall": 0.7887,
+        "f1-score": 0.8642,
+        "support": 355.0
+      },
+      "Newcastle disease": {
+        "precision": 0.4615,
+        "recall": 0.6429,
+        "f1-score": 0.5373,
+        "support": 84.0
+      },
+      "Salmonella": {
+        "precision": 0.777,
+        "recall": 0.9591,
+        "f1-score": 0.8585,
+        "support": 367.0
+      }
+    },
+    "by_label_source": {
+      "farm": {
+        "photos": 975,
+        "accuracy": 0.8605
+      },
+      "lab": {
+        "photos": 180,
+        "accuracy": 0.7111
+      }
+    },
+    "confusion_matrix": [
+      [
+        281,
+        5,
+        32,
+        31
+      ],
+      [
+        3,
+        280,
+        25,
+        47
+      ],
+      [
+        4,
+        3,
+        54,
+        23
+      ],
+      [
+        4,
+        5,
+        6,
+        352
+      ]
+    ]
+  },
+  "resnet18": {
+    "accuracy": 0.9697,
+    "accuracy_95ci": [
+      0.9602,
+      0.9792
+    ],
+    "macro_f1": 0.9674,
+    "macro_f1_95ci": [
+      0.955,
+      0.9785
+    ],
+    "per_class": {
+      "Coccidiosis": {
+        "precision": 0.9746,
+        "recall": 0.9885,
+        "f1-score": 0.9815,
+        "support": 349.0
+      },
+      "Healthy": {
+        "precision": 0.9655,
+        "recall": 0.9465,
+        "f1-score": 0.9559,
+        "support": 355.0
+      },
+      "Newcastle disease": {
+        "precision": 0.9639,
+        "recall": 0.9524,
+        "f1-score": 0.9581,
+        "support": 84.0
+      },
+      "Salmonella": {
+        "precision": 0.9703,
+        "recall": 0.9782,
+        "f1-score": 0.9742,
+        "support": 367.0
+      }
+    },
+    "by_label_source": {
+      "farm": {
+        "photos": 975,
+        "accuracy": 0.9867
+      },
+      "lab": {
+        "photos": 180,
+        "accuracy": 0.8778
+      }
+    },
+    "confusion_matrix": [
+      [
+        345,
+        4,
+        0,
+        0
+      ],
+      [
+        7,
+        336,
+        2,
+        10
+      ],
+      [
+        1,
+        2,
+        80,
+        1
+      ],
+      [
+        1,
+        6,
+        1,
+        359
+      ]
+    ]
+  }
+}

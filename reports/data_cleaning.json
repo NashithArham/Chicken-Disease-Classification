@@ -1,0 +1,18 @@
+{
+  "photos_in_dataset": 8067,
+  "removed_conflicting_labels": 38,
+  "groups_with_conflicting_labels": 19,
+  "removed_copies": 334,
+  "photos_kept": 7695,
+  "kept_per_class": {
+    "Coccidiosis": 2327,
+    "Healthy": 2366,
+    "Newcastle disease": 560,
+    "Salmonella": 2442
+  },
+  "split_sizes": {
+    "train": 5386,
+    "test": 1155,
+    "val": 1154
+  }
+}
