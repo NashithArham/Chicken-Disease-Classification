@@ -87,5 +87,6 @@ pytest                   # tests
 - **Data:** D. Machuve, E. Nwankwo, E. Lyimo, E. Maguo and C. Munisi,
   *Machine Learning Dataset for Poultry Diseases Diagnostics* (CC BY 4.0), described in
   [Poultry diseases diagnostics models using deep learning](https://pmc.ncbi.nlm.nih.gov/articles/PMC9376463/), 2022.
+- **Example photos:** the four photos in [`examples/`](examples) come unchanged from that dataset.
 - **Pretrained weights:** ResNet-18 from [timm](https://github.com/huggingface/pytorch-image-models).
 - The code was written with the help of Claude, an AI assistant.
