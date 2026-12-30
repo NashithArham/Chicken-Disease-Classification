@@ -3,6 +3,8 @@
 Which disease does a chicken have, judging by a photo of its droppings? This project fine-tunes a
 ResNet-18 in PyTorch to tell four classes apart: coccidiosis, salmonella, Newcastle disease and healthy.
 
+**[Try it in your browser](https://chicken-disease-classification-pzevsesicgjmkkkkeql5vp.streamlit.app/)**
+
 It extends [Krish Naik's tutorial](https://github.com/krishnaik06/Chicken-Disease-Classification-Projects),
 which trains a frozen VGG16 on about 390 photos in two classes.
 
@@ -57,7 +59,7 @@ predicts that class.
 
 ## Run it yourself
 
-Try the trained model in the browser:
+Try the trained model on your own computer:
 
 ```bash
 pip install -r requirements.txt
